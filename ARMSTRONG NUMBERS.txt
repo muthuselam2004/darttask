@@ -1,0 +1,423 @@
+ARMSTRONG NUMBERS
+
+void main() {
+  int number = 153; // Change this number to test others
+  int original = number;
+  int sum = 0;
+  int digits = number.toString().length;
+
+  while (number > 0) {
+    int digit = number % 10;
+    sum += pow(digit, digits).toInt();
+    number ~/= 10;
+  }
+
+  if (sum == original) {
+    print("$original is an Armstrong number.");
+  } else {
+    print("$original is not an Armstrong number.");
+  }
+}
+//Task
+
+void main(){
+ String a = "Dart is a programming language";
+  
+  int b =0;
+  
+  for(int i = 0;i<a.length;i++){
+    b++;
+  }
+  print(b);
+}
+
+
+1.GREATEST NUMBERS
+void main(){
+  int a= 10;
+  int b = 20;
+  int c =30;
+  int result;
+  
+  if (a>b && a>c){
+    result = a;
+  }else if(b>c){
+    result =b;
+  }else{
+    result = c;
+  }
+  print("greatest number is $result");
+  
+2.REMOVE THE VOWELS AND REVERSE THE STRING
+
+ String m = "Hello Developer";
+  int i = 0;
+  String n ="";
+  for(i = m.length-1;i>=0;i--)
+
+{
+    if(!(m[i]=='a'|| m[i]=='e'|| m[i]=='i'||m[i]=='o'||m[i]=='u')){
+      n=n+m[i];
+    }
+  }
+  print(n);
+
+3.LOWER CASE TO UPPER CASE
+  
+  String name = "muthuselvam";
+  String output = name.toUpperCase();
+  
+  print("uppercase:$output");
+  
+  4.UPPER CASE TO LOWER CASE
+
+  String x = "MUTHU SELVAM";
+  String y = x.toLowerCase();
+  
+  print("lowercase:$y");
+  
+  
+ 5.SMALLEST NUMBER
+  
+ int d = 25;
+  int e = 15;
+  int f = 30;
+  int want;
+  
+  if(d<e && d<f){
+    want = a;
+  }else if (e<f){
+    want = e;
+  }else{
+    want = f;
+  }
+  print("lowest number :$want");
+  
+  
+  FIRST AND LAST WORD OF THE STRING
+
+  String s ="Karthic";
+  print("First:${s[0]}");
+  print("Last:${s[s.length-1]}");
+
+
+  LAST AND FIRST WORD OF THE STRING
+
+  
+  String t = "Kameshwaran";
+  print("Last:${t[t.length-1]}");
+  print("First:${s[0]}");
+
+FINDING THE MINIMUM AND SECOND MINIMUM OF LIST 
+
+void main() {
+  List<int> a = [55, 26, 91, 18, 73];
+
+  int b = 99999;
+  int c = 99999;
+
+  
+  for (int i = 0; i < a.length; i++) {
+    if (a[i] < b) {
+      c = b;
+      b = a[i];
+    } else if (a[i] < c && a[i] != b) {
+      c = a[i];
+    }
+  }
+
+  print("Minimum: $b");
+  print("Second Minimum: $c");
+}
+
+MAXIMUM NUMBERS IN THE LIST
+
+
+List<int> a = [5, 2, 9, 1, 6];
+
+  int b = a[0]; // Start with first element
+
+  for (int i = 1; i < a.length; i++) {
+    if (a[i] > max) {
+      max = numbers[i];
+    }
+  }
+
+  print("Maximum number is: $max");
+
+
+MINIMUM NUMBERS IN THE LIST
+
+
+List<int> a = [5, 2, 9, 1, 6];
+
+  int b = a[0]; 
+  for (int i = 1; i < a.length; i++) {
+    if (a[i] < b) {
+      b = a[i];
+    }
+  }
+
+  print("Minimum number is: $b");
+
+
+
+
+COMBINE AND FIND THE MIDDLE ELEMENT IN LIST AS ODD OR EVEN 
+ 
+
+List a = [1, 2, 3, 4, 10];
+  List b = [16 , 6, 7,  9];
+
+  a.addAll(b);
+  print(a);
+
+
+  if (a.length % 2 == 0) {
+    var c = a[a.length ~/ 2];
+    print(c);
+    var d = a[a.length ~/ 2 - 1];
+    print(d);
+    var e = c + d;
+    print(e);
+  } else if (a.length % 2 == 1) {
+    var c = a[a.length ~/ 2];
+    print(c);
+  }
+
+
+void main() {
+  String a = "  Dart   is an easy  and powerful   language  ";
+  
+  int b = 0;
+  bool c = false;
+
+  for (int i = 0; i < a.length; i++) {
+        if (sentence[i] != ' ') {
+           if (!c) {
+        b++;
+        c = true;
+      }
+    } else {
+            c = false;
+    }
+  }
+
+  print("Number of words: $b"); 
+}
+
+
+ String a = "Hello world this is Dart";
+  int b = 0;
+
+  for (int i = 0; i < a.length; i++) {
+    if (a[i] != ' ' && (i == 0 || a[i - 1] == ' ')) {
+           b++;
+    }
+  }
+
+  print("Number of words: $b");
+  
+  
+  
+}
+
+
+Find the common elements in two lists:
+
+void main(){
+  List a =[1,2,3,4,5];
+  List b =[6,2,4,9,10];
+  
+  List c =[];
+  
+  for(int i =0;i<a.length;i++){
+    for(int j =0;j<=i;j++){
+      if(a[i]==b[j]){
+        c.add(a[i]);
+        
+      }
+}
+}
+  print("Common Elements:");
+  for(int k=0;k<c.length;k++){
+    print(c[k]);
+  }
+
+
+List<int> a = [1, 2, 3, 2, 4, 1, 5, 5];
+  List<int> b = [];
+  int n = a.length;
+
+  for (int i = 0; i < n; i++) {
+    int c = 0;
+
+    // Check if already counted
+    for (int k = 0; k < b.length; k++) {
+      if (a[i] == b[k]) {
+        c = 1;
+      }
+    }
+
+    int d = 0;
+    for (int j = 0; j < n; j++) {
+      if (a[i] == a[j]) {
+        d = d + 1;
+      }
+    }
+
+    if (c == 0) {
+     
+      b.add(a[i]);
+
+
+      if (d > 1) {
+        print("Element: ${a[i]}$d");
+      }
+    }
+  }
+}
+
+
+
+void main() {
+  List<int> numbers = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15, 17];
+  
+  for (var num in numbers) {
+    int count = 0;
+
+    for (int i = 1; i <= num; i++) {
+      if (num % i == 0) {
+        count++;
+      }
+    }
+
+    if (count == 2) { // Prime means only divisible by 1 and itself
+      print(num);
+    }
+  }
+}
+
+
+void main() {
+  int a = 100;
+  List<int> b = [];
+
+  for (int c = 2; c <= a; c++) {
+    int d = 0;
+
+    for (int i = 1; i <= c; i++) {
+      if (c % i == 0) {
+        d = d + 1;
+      }
+    }
+
+    // Prime means exactly 2 divisors
+    if (d == 2) {
+      b.add(c);
+    }
+  }
+
+  print(primes);
+  print("Total prime numbers: ${primes.length}");
+}
+
+void main() {
+  List<int> a = [12, 45, 7, 89, 23, 56, 89, 67];
+
+  int b = arr[0];
+  int c = arr[0];
+
+  for (int i = 0; i < arr.length; i++) {
+    if (a[i] > b) {
+      c = b;
+      b = a[i];
+    } else if (a[i] > c && a[i] != b) {
+      c = a[i];
+    }
+  }
+
+  print("Largest: $b");
+  print("Second Largest: $c");
+}
+
+
+
+void main() {
+  String a = "care", b = "race";
+  List c1 = a.split(""), c2 = b.split("");
+  for (int i = 0; i < c1.length; i++) {
+    for (int j = 0; j < c2.length; j++) {
+      if (c1[i] == c2[j]) {
+        c2[j] = ""; // mark matched
+        c1[i] = ""; // mark matched
+        j = c2.length; // exit inner loop
+      }
+    }
+  }
+  int count = 0;
+  for (int i = 0; i < c1.length; i++) if (c1[i] != "") count++;
+  for (int i = 0; i < c2.length; i++) if (c2[i] != "") count++;
+  print(count == 0 ? "Anagram" : "Not Anagram");
+}
+
+
+
+
+
+
+
+
+
+
+
+Given the input and output, your task is to figure out the logic.
+Task 1:
+Input: [0, 1, false, 2, '', 3, null, undefined, NaN]
+Output: [1, 2, 3]
+
+________________________________________
+Task 2:
+Input: [1, 2]
+Output: [[], [1], [2], [1, 2]]
+👉 Return all possible subsets of the array.
+________________________________________
+Task 3:
+Input: "abcdef", 2
+Output: "efabcd"
+👉 Rotate the string right by 2 characters.
+________________________________________
+Task 4:
+Input: "2 + 3 * 4"
+Output: 14
+👉 Evaluate the string as a math expression.
+________________________________________
+Task 5:
+Input: 1234
+Output: [1, 2, 3, 4]
+
+________________________________________
+
+
+Task 6:
+Input: [1, 2, 3, 4, 5, 6]
+Output: [2, 4, 6, 5, 3, 1]
+👉 Print even numbers in order and odd numbers in reverse.
+________________________________________
+Task 7:
+Input: "helloWorldTest"
+Output: "hello_world_test"
+
+________________________________________
+Task 8:
+
+Input: "hello"
+Output: { h: [0], e: [1], l: [2, 3], o: [4] }
+
+________________________________________
+Task 9:
+Input: "4x3y1z"
+Output: "xxxxyyyz"
+
+
+

@@ -1,0 +1,185 @@
+1.FIBONACCI SERIES UPTO n TERMS
+
+void main(){
+
+ int n = 10;
+  int a = 0;
+  int b = 1;
+  int i = 1;
+
+  print("Fibonacci series up to $n terms:");
+  while (i <= n) {
+    print(a);
+    int next = a + b;
+    a = b;
+    b = next;
+    i = i + 1;
+  }
+}
+
+2.CALCULATE THE FACTORIAL NUMBERS
+
+void main() {
+  int num = 5;
+  int fact = 1;
+  int i = 1;
+
+  while (i <= num) {
+    fact = fact * i;
+    i = i + 1;
+  }
+
+  print("Factorial of $num is $fact");
+}
+
+3.FIND THE NUMBER IS PRIME OR NOT
+
+void main(){
+   int num = 17;
+  int i = 2;
+  int count = 0;
+
+  while (i < num) {
+    if (num % i == 0) {
+      count = count + 1;
+    }
+    i = i + 1;
+  }
+
+  if (num <= 1) {
+    print("Not Prime");
+  } else {
+    if (count == 0) {
+      print("$num is Prime");
+    } else {
+      print("$num is Not Prime");
+    }
+  }
+
+ 
+}
+4.CHECK THE NUMBER IS EVEN OR ODD
+
+void main() {
+  int num = 7;
+
+  if ((num % 2) == 0) {
+    print("$num is Even");
+  } else {
+    print("$num is Odd");
+  }
+}
+
+5.FIND ALL PRIME NUMBERS WITHIN THE RANGE
+
+void main() {
+  int start = 10;
+  int end = 30;
+  int num = start;
+
+  print("Prime numbers from $start to $end:");
+
+  while (num <= end) {
+    int i = 2;
+    int count = 0;
+
+    while (i < num) {
+      if (num % i == 0) {
+        count = count + 1;
+      }
+      i = i + 1;
+    }
+
+    if (num > 1) {
+      if (count == 0) {
+        print(num);
+      }
+    }
+
+    num = num + 1;
+  }
+}
+
+6.FIND THE FUNCTION WHETHER THE GIVEN NUMBER IS PERFECT NUMBER OR NOT
+
+
+void main() {
+  int num = 28;
+  int i = 1;
+  int sum = 0;
+
+  while (i < num) {
+    if (num % i == 0) {
+      sum = sum + i;
+    }
+    i = i + 1;
+  }
+
+  if (sum == num) {
+    print("$num is a Perfect Number");
+  } else {
+    print("$num is Not a Perfect Number");
+  }
+}
+
+7.CALCULATE THE SUM OF DIGITS
+
+void main() {
+  int number = 1234;
+  int sum = 0;
+
+  while (number > 0) {
+    int digit = number % 10;
+    sum += digit;
+    number ~/= 10; // Integer division
+  }
+
+  print("Sum of digits: $sum");
+}
+
+8.REVERSE THE INTEGER
+
+
+void main() {
+  int number = 1234;
+  int reversed = 0;
+
+  while (number > 0) {
+    int digit = number % 10;
+    reversed = reversed * 10 + digit;
+    number ~/= 10;
+  }
+
+  print("Reversed number: $reversed");
+}
+
+9.FIND THE LARGEST ELEMENT IN ARRAY
+
+
+void main() {
+  List<int> arr = [10, 5, 30, 25];
+  int largest = arr[0];
+
+  for (int i = 1; i < arr.length; i++) {
+    if (arr[i] > largest) {
+      largest = arr[i];
+    }
+  }
+
+  print("Largest element: $largest");
+}
+
+10.CALCULATE THE AVERAGE OF ELEMENTS IN AN ARRAY
+
+void main() {
+  List<int> arr = [10, 20, 30, 40];
+  int sum = 0;
+
+  for (int i = 0; i < arr.length; i++) {
+    sum += arr[i];
+  }
+
+  double average = sum / arr.length;
+
+  print("Average: $average");
+}

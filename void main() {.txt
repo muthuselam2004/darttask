@@ -1,0 +1,455 @@
+void main() {
+  String input = "muthuselvam1608@gmail.com";
+
+  int upperCaseCount = 0;
+  int lowerCaseCount = 0;
+  int digitCount = 0;
+  int specialCharCount = 0;
+
+  for (int i = 0; i < input.length; i++) {
+    String char = input[i];
+
+    if (RegExp(r'[A-Z]').hasMatch(char)) {
+      upperCaseCount++;
+    } else if (RegExp(r'[a-z]').hasMatch(char)) {
+      lowerCaseCount++;
+    } else if (RegExp(r'[0-9]').hasMatch(char)) {
+      digitCount++;
+    } else {
+      specialCharCount++;
+    }
+  }
+
+  print("Uppercase Letters: $upperCaseCount");
+  print("Lowercase Letters: $lowerCaseCount");
+  print("Digits: $digitCount");
+  print("Special Characters: $specialCharCount");
+}
+
+
+
+
+void main() {
+  String text = "abcabcbb";
+  int maxLength = 0;
+
+  int i = 0;
+  while (i < text.length) {
+    List<String> seen = [];     int j = i;
+
+    while (j < text.length) {
+      String currentChar = text[j];
+
+      // Check if currentChar is already in seen
+      int k = 0;
+      int found = 0; // We'll use this instead of a bool
+      while (k < seen.length) {
+        if (seen[k] == currentChar) {
+          found = 1;
+        }
+        k = k + 1;
+      }
+
+      if (found == 1) {
+        // character repeated, stop this inner loop
+        j = text.length; // simulate break by ending loop
+      } else {
+        seen.add(currentChar);
+        if (seen.length > maxLength) {
+          maxLength = seen.length;
+        }
+        j = j + 1;
+      }
+    }
+
+    i = i + 1;
+  }
+
+  print("Longest substring length: $maxLength");
+}
+
+
+LENGTH OF THE LONGEST SUBSTRING WITHOUT REPEATED CHARACTERS
+
+void main() {
+  String a = "Muthu Selvam";
+  
+  List<String> b = [];   //Empty list to store the value
+  
+  int i = 0;            //To check the no of letters in string
+
+  while (i < a.length) {
+    
+    String c = a[i];        // assign the value
+    
+    int d = 0;           //To check whether the string is already seen or not
+    
+    int j = 0;          //To store the loop in B
+
+    while (j < b.length) {
+      
+      if (b[j] == c) {
+       
+        d = 1;         // To check the current letters in B
+      }
+      
+      j = j + 1;      // To check the next letter using increment
+    }
+   
+    if (d == 0) {    // To add the list to B
+     
+      b.add(c);
+    }
+   
+    i = i + 1;          // To check the next letter
+  }
+  
+  String e = "";       // To add the unique lettters
+
+  int k = 0;          //counter of B
+
+  while (k < b.length) {
+  
+    e = e + b[k];            //Add the subsequences in a order
+    
+    k = k + 1; 
+  }
+  print("Longest Subsequence Length:${b.length}");
+  print("Longest Subsequences:$e");
+}
+
+FIND THE NON REPEATING CHARACTERS ONLY
+
+String a = "aapplee";
+  String b = "";
+
+  for (int i = 0; i < a.length; i++) {
+    int c = 0;
+
+    for (int j = 0; j < a.length; j++) {
+      if (a[i] == a[j]) {
+        c = c + 1;
+      }
+    }
+
+    if (c == 1) {
+      b = b + a[i];
+    }
+  }
+
+  print("Only non-repeated characters: $result");
+}
+
+FINDING THE NON REPEATING CHARACTERS IN STRING AND SHOW THE FIRST NON REPEATING CHARACTERS IN STRING
+
+void main() {
+  String a = "MUTHU SELVAM";
+  String b = "";
+  for (int i = 0; i < a.length; i++) {
+    int c = 0;
+    for (int j = 0; j < a.length; j++) {
+      if (a[i] == a[j]) {
+        c = c + 1;
+      }
+    }
+    if (c == 1 && b == "") {
+      b = a[i];
+    }
+  }
+  print("Only non repeated values:$b");
+}
+
+
+
+List<int> a = [3, 5, 2, 9, 7];
+  int b = -999999;
+  int c = -999999;
+
+  for (int i = 0; i < a.length; i++) {
+    if (a[i] > b) {
+      c = b;
+      b = a[i];
+    } else {
+      if (a[i] > c) {
+        c = a[i];
+      }
+    }
+  }
+
+  int product = b * c;
+  print("Maximum product: $product");
+
+
+
+
+
+void main() {
+List<int> a =[4,6,3,7,8,16];
+  int b=0;
+  int c =0;
+  for(int i = 0;i<a.length;i++){
+    if(a[i]>b){
+      c=b;
+      b=a[i];
+    }
+    else{
+     if(a[i]>c){
+       c=a[i];
+     }
+    }
+  }
+  int d = b-c;
+  print("Maximum elements:$d");
+    
+  }
+
+void main(){
+  int a = 13195; 
+  int b = 2;
+  int c = 1;
+
+  while (b <= a) {
+    if (a % b == 0) {
+      a = a ~/ b;
+      c = b;
+    } else {
+      b = b + 1;
+    }
+  }
+
+  print("Largest prime factor is $c");
+}
+
+
+
+void main() {
+  int a = 13195; 
+  int b = 2;
+  List<int> c = [];
+
+  while (b <= a) {
+    if (a % b == 0) {
+      a = a ~/ b;
+      c.add(b); //  Prime factor store 
+    } else {
+      b = b + 1;
+    }
+  }
+
+  // Now find the largest prime factor manually
+  int i = 0;
+  int largest = 0;
+  while (i < c.length) {
+    if (c[i] > e) {
+      e = c[i];
+    }
+    i = i + 1;
+  }
+
+  }
+
+
+
+void main() {
+  int a = 12321;
+  String b = a.toString();
+  String reversed = reverseString(str);
+  String message = (str == reversed) ? "a palindrome" : "not a palindrome";
+  print("$number is $message");
+}
+
+String reverseString(String s) =>
+    s.isEmpty ? s : reverseString(s.substring(1)) + s[0];
+
+
+// FUNCTION RECURSION  METHOD
+
+void main() {
+  values(int a) {
+    int b=a;
+   int c = 0;
+    while (a > 0) {
+      int d = a % 10;
+      c = c * 10 + d;
+      a ~/= 10;
+    }
+   
+    print(c == b ? 'palindrome' : 'not palindrome');
+  }
+
+  values(1221);
+}
+
+FIND THE TARGET AND ITS COMBINATION IN DART
+
+void main() {
+  int target = 8;
+  List<int> b = [1, 2, 3, 5, 7, 8];
+
+  print("Combinations that make $target:");
+
+  int i = 0;
+  while (i < b.length) {
+    int j = 0;
+    while (j < b.length) {
+      if ((b[i] + b[j]) == a) {
+        // To avoid printing same pair twice (like [3,5] and [5,3])
+        if (b[i] <= b[j]) {
+          print("[${b[i]}, ${b[j]}]");
+        }
+      }
+      j = j + 1;
+    }
+    i = i + 1;
+  }
+}
+
+void main() {
+  List<int> list = [1, 2, 3, 4, 5];
+  int len = 5;
+  int i = 0;
+
+  while (i < len) {
+    List<int> rotated = [0, 0, 0, 0, 0];
+    int k = 0;
+    int j = len - 1 - i;
+
+    // First loop: from (len - 1 - i) to end
+    int a = j;
+    while (a < len) {
+      rotated[k] = list[a];
+      k = k + 1;
+      a = a + 1;
+    }
+
+    // Second loop: from 0 to (len - 2 - i)
+    int b = 0;
+    while (b < j) {
+      rotated[k] = list[b];
+      k = k + 1;
+      b = b + 1;
+    }
+
+    // Print rotated list
+    int p = 0;
+    while (p < len) {
+      stdout.write(rotated[p]);
+      stdout.write(" ");
+      p = p + 1;
+    }
+    print("");
+
+    i = i + 1;
+  }
+}
+
+
+void main() {
+  List<int> list = [1, 2, 3, 4, 5];
+  int len = 5;
+
+  for (int i = 0; i < len; i++) {
+    // print rotation
+    for (int j = 0; j < len; j++) {
+      int index = (len - 1 - i + j) % len;
+      stdout.write(list[index]);
+      stdout.write(" ");
+    }
+    print("");
+  }
+}
+
+
+void main() {
+  List<int> a = [1, 2, 3, 4, 5];
+  int n = a.length;
+
+  for (int i = 1; i <= n; i++) {
+    List<int> c = [];
+
+
+    for (int j = 0; j < i; j++) {
+      c.add(a[n - i + j]);
+    }
+
+        for (int k = 0; k < n - i; k++) {
+      c.add(a[k]);
+    }
+
+    print(rotated);
+  }
+}
+
+void main() {
+  List<int> arr = [1, 2, 3, 4, 5];
+  int n = arr.length;
+
+  for (int r = 1; r <= n; r++) {
+    List<int> result = [];
+
+    // First: last r elements
+    for (int i = n - r; i < n; i++) {
+      result.add(arr[i]);
+    }
+
+    // Second: remaining front elements
+    for (int i = 0; i < n - r; i++) {
+      result.add(arr[i]);
+    }
+
+    print(result);
+  }
+}
+
+
+
+
+void main() {
+  String a = "care", b = "race";
+  List c1 = a.split(""), c2 = b.split("");
+  for (int i = 0; i < c1.length; i++) {
+    for (int j = 0; j < c2.length; j++) {
+      if (c1[i] == c2[j]) {
+        c2[j] = ""; // mark matched
+        c1[i] = ""; // mark matched
+        j = c2.length; // exit inner loop
+      }
+    }
+  }
+  int count = 0;
+  for (int i = 0; i < c1.length; i++) if (c1[i] != "") count++;
+  for (int i = 0; i < c2.length; i++) if (c2[i] != "") count++;
+  print(count == 0 ? "Anagram" : "Not Anagram");
+}
+
+
+
+void main() {
+  int n = 10; // You can change the number
+  int fact = 1;
+
+  // Step 1: Find factorial
+  for (int i = 1; i <= n; i++) {
+    fact = fact * i;
+  }
+
+  int zeroCount = 0;
+  int temp = fact;
+
+  for (int i = temp; i > 0; i = i ~/ 10) {
+    int digit = i % 10;
+    if (digit == 0) {
+      zeroCount = zeroCount + 1;
+    } else {
+      i = 0; // To stop the loop (like break)
+    }
+  }
+
+  print("Factorial: $fact");
+  print("Trailing Zeros: $zeroCount");
+}
+
+
+
+
+
